@@ -1,0 +1,155 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Verdana, sans-serif;
+    color: beige;
+    /*font-size: 10pt;*/
+}
+
+main{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas:
+    'h h'
+    'ar n'
+    'f f'
+    ;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1000px;
+    background-color: #333333;
+}
+
+header{
+    grid-area: h;
+    background-image: url('design/beer-new_401732638.jpg');
+    height: 300px;
+    background-size: cover;
+    font-family: Garamond;
+    font-weight: bold; /*vastag*/
+    font-size: 32px;
+    letter-spacing: 4px;
+    text-align: left;
+    padding-left: 30px;
+    padding-top: 30px;
+}
+
+article{
+    grid-area: ar;
+}
+
+nav{
+    grid-area: n;
+}
+
+footer{
+    grid-area: f;
+}
+
+body{
+    background-image: url('design/teglafal.jpg');
+    display: block;
+    
+}
+
+nav ol li{
+        list-style-type: none;
+        border:1px solid white;
+        border-radius:  5px;
+        padding: 10px;
+        width: auto;
+        text-align: left;
+        padding-left: 20px;
+        margin-bottom: 10px;
+}
+
+nav ol{
+    margin: 10px;
+}
+
+li:hover{
+    background-color: lightblue;
+}
+
+a{
+    text-decoration: none;
+}
+
+a{
+    color:red;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover{
+    color: white;
+}
+
+
+/*a:visited{
+    /*mar egyszer ralett nyomva
+    background-color: lightblue;
+}
+
+/*a:active{
+    /*nyomva tartja rajta
+    background-color: yellow;
+}
+
+/*a:link{
+    /*meg sosem kattintottam ra
+    color:purple
+}
+*/
+
+article p, footer p{
+    text-align: justify;
+}
+
+article *{
+    font-size: 12px
+}
+
+article h2{
+    font-size: 15px;
+}
+
+
+figure img{
+    width:200px ;
+    height: auto; 
+    margin: 20px;
+    padding:5px;
+    border: solid 1px darkgray;
+    border-radius: 10px; 
+}
+
+figure{
+    float:left
+}
+
+section{
+    float: right;
+}
+
+footer{
+    background-color: grey;
+    color: white;
+    letter-spacing: 2px;
+    padding: 10px;
+
+}
+
+footer p{
+    text-align: center;
+}
+
+#felsorol li{
+    list-style-type: square;
+}
+
+#felsorol {
+    padding: 50px;
+}

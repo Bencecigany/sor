@@ -75,11 +75,7 @@ li:hover{
 
 a{
     text-decoration: none;
-}
-
-a{
-    color:red;
-    text-decoration: none;
+    color: red;
     font-weight: bold;
 }
 
@@ -88,19 +84,17 @@ a:hover{
 }
 
 
-/*a:visited{
-    /*mar egyszer ralett nyomva
+/*
+a:visited{
     background-color: lightblue;
 }
 
-/*a:active{
-    /*nyomva tartja rajta
+a:active{
     background-color: yellow;
 }
 
-/*a:link{
-    /*meg sosem kattintottam ra
-    color:purple
+a:link{
+    color: purple;
 }
 */
 
@@ -109,7 +103,7 @@ article p, footer p{
 }
 
 article *{
-    font-size: 12px
+    font-size: 12px;
 }
 
 article h2{
@@ -127,7 +121,7 @@ figure img{
 }
 
 figure{
-    float:left
+    float: left;
 }
 
 section{
@@ -151,5 +145,43 @@ footer p{
 }
 
 #felsorol {
-    padding: 50px;
+    padding: 25px;
+}
+
+
+#sor-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    background-color: #444444;
+    color: beige;
+}
+
+#sor-tabla th {
+    background-color: #222222;
+    color: beige;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #666666;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#sor-tabla td {
+    padding: 8px 10px;
+    text-align: center;
+    border: 1px solid #666666;
+    font-size: 12px;
+}
+
+#sor-tabla tbody tr:nth-child(even) {
+    background-color: #555555;
+}
+
+#sor-tabla tbody tr:nth-child(odd) {
+    background-color: #444444;
+}
+
+#sor-tabla tbody tr:hover {
+    background-color: #666666;
 }
